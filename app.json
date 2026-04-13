@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "CourtRun",
+    "slug": "courtrun",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "web": {
+      "bundler": "metro"
+    },
+    "experiments": {
+      "tsconfigPaths": true
+    }
+  }
+}
